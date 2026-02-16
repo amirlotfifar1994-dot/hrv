@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data provenance – HRV Dashboard</title>
+  <style>
+    body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; margin: 0; background: #f8fafc; color: #111827; }
+    main { max-width: 900px; margin: 0 auto; padding: 24px 16px 40px; }
+    .banner { background: #fffbeb; border: 1px solid #f59e0b; padding: 12px 14px; border-radius: 10px; }
+    h1 { margin: 18px 0 8px; font-size: 22px; }
+    h2 { margin: 18px 0 8px; font-size: 18px; }
+    code, pre { background: #0b1220; color: #e5e7eb; padding: 2px 6px; border-radius: 6px; }
+    a { color: #1d4ed8; }
+    ul { line-height: 1.55; }
+    .muted { color: #6b7280; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="banner">
+      <strong>TEST MODE / SIMULATED DATA:</strong>
+      The dataset used by this dashboard is synthetic and exists to validate the analysis pipeline and UI.
+      It is <strong>not</strong> human-participant trial data and must not be cited as RCT findings.
+    </div>
+
+    <h1>Data provenance</h1>
+    <p class="muted">This page documents the status and contents of the dataset shipped with the dashboard build.</p>
+
+    <h2>Status</h2>
+    <ul>
+      <li>This build is intended as a <strong>protocol / analysis-plan dashboard</strong> plus <strong>simulated outputs</strong> for pipeline validation.</li>
+      <li>For the study protocol and analysis plan, see the GitHub repository:
+        <a href="https://github.com/amirlotfifar1994-dot/HRV-Biofeedback-Decision-Making-RCT" target="_blank" rel="noreferrer">HRV-Biofeedback-Decision-Making-RCT</a>.</li>
+    </ul>
+
+    <h2>Files included</h2>
+    <ul>
+      <li><code>participants_with_params.csv</code> – participant-level synthetic table (N=160; 80/80 group split).</li>
+      <li><code>summary_statistics.json</code> – aggregated outputs (means, SDs, p-values, effect sizes) consistent with the CSV.</li>
+      <li><code>rl_parameters.csv</code> – RL parameter table (overlaps with RL columns in the CSV).</li>
+      <li><code>manipulation_check.png</code>, <code>comprehensive_results.png</code> – watermarked simulated figures.</li>
+    </ul>
+
+    <h2>What this bundle is NOT</h2>
+    <ul>
+      <li>Not a de-identified export of human participant data.</li>
+      <li>Not final RCT results.</li>
+      <li>Not sufficient by itself for a results-based preprint.</li>
+    </ul>
+
+    <h2>If you want a results-based preprint</h2>
+    <p>You must include (at minimum): ethics approval details, recruitment & CONSORT flow, data collection dates/location, primary/secondary outcomes computed from real trial data, a data availability statement (or restricted access policy), and reproducible scripts with checksums of raw inputs.</p>
+
+    <p><a href="./index.html">Back to dashboard</a></p>
+  </main>
+</body>
+</html>

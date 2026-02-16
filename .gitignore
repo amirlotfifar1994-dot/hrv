@@ -1,0 +1,16 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Outputs
+patched_project_v2/outputs_testmode/
+
+# Stan / compiled
+*.rds
+*.csv~
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

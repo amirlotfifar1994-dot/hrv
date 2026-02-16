@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HRV Biofeedback Study Dashboard (Simulated Data)</title>
+    <script type="module" crossorigin src="./assets/index-BCcMhX4Q.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DhWeFD3D.css">
+    <style>
+      /* Prominent disclosure banner (kept outside React root so it cannot be accidentally removed by app rendering) */
+      #testmode-banner {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #fffbeb; /* amber-50 */
+        border-bottom: 1px solid #f59e0b; /* amber-500 */
+        color: #111827; /* gray-900 */
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        padding: 10px 14px;
+        line-height: 1.35;
+        font-size: 13px;
+      }
+      #testmode-banner strong { font-weight: 700; }
+      #testmode-banner a { color: #1d4ed8; text-decoration: underline; }
+      body { padding-top: 56px; }
+      @media (max-width: 640px) { body { padding-top: 76px; } }
+    </style>
+  </head>
+  <body>
+    <div id="testmode-banner">
+      <strong>TEST MODE / SIMULATED DATA:</strong> The numbers, plots, and hypothesis “support” labels shown on this page are generated from a <strong>synthetic dataset</strong> used to validate the analysis pipeline and dashboard rendering.
+      They are <strong>not</strong> results from human participants and must not be cited as trial findings.
+      See: <a href="./data-provenance.html">Data provenance</a> • <a href="https://github.com/amirlotfifar1994-dot/HRV-Biofeedback-Decision-Making-RCT" target="_blank" rel="noreferrer">GitHub protocol/analysis plan</a>.
+    </div>
+    <div id="root"></div>
+  </body>
+</html>
